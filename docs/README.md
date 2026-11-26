@@ -6,6 +6,7 @@
 docs/
 ├── README.md                   # 本文件
 ├── review.md                   # 各类文档的目标、范围、越界示例
+├── check.py                    # 文档校验脚本
 ├── prd.template.md             # PRD 模板
 ├── design.template.md          # 设计模板
 ├── prd.md                      # PRD
@@ -84,5 +85,7 @@ docs/
 - ADR：复制 `adr/0000-template.md` 为 `adr/NNNN-<english-slug>.md`
 
 ## Review
+
+三类文档每次修改后，运行 `python3 docs/check.py` 并修复全部 error。脚本执行本文件中可机械检查的规则，与本文件不一致时以本文件为准。
 
 三类文档每次实质修改后，对照 `review.md` 中对应类型的目标和范围，检查是否有越界内容。三类文档 frontmatter 的 `review` 字段指向对应章节。废弃的 ADR 只检查 `status` 和所在目录。
