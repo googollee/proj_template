@@ -67,6 +67,7 @@ review 的核心：对照每类文档的目标和范围，检查是否有越界�
 - 需求和其他文档以 `[文字](路径)` 链接引用，没有只写编号或裸路径，没有复述
 - 英文 slug 文件名，四位编号在 `adr/` 与 `adr/deprecated/` 中不重复
 - `adr/`（不含 `deprecated/`）中只有提议和生效的 ADR，`adr/deprecated/` 中只有废弃的 ADR
+- 合入主线时，没有提议状态的 ADR
 - 废弃的 ADR 只检查 `status` 和所在目录，其余检查项不适用
 
 ## design
@@ -97,7 +98,7 @@ review 的核心：对照每类文档的目标和范围，检查是否有越界�
 
 **检查项**
 - frontmatter 含 `type: design` 和 `review: review.md#design`
-- 没有指向 `adr/deprecated/` 的链接；合入主线时，引用的 ADR 都是「生效」状态
+- 没有指向 `adr/deprecated/` 的链接
 - 需求、ADR 和其他文档以 `[文字](路径)` 链接引用，没有只写编号或裸路径，没有复述
 - 每个关键划分都写明结论，理由链接到 ADR
 - 模块设计不引用 `design.md`，模块设计之间不互相引用
