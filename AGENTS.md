@@ -1,6 +1,6 @@
 # AGENTS.md
 
-本项目的文档放在 `docs/` 目录。文档规则见 `docs/README.md`，操作文档前先读；写完后对照 `docs/review.md` 自查 `docs/check.py` 查不了的内容。
+本项目的文档放在 `docs/` 目录。文档规则见 `docs/README.md`，操作文档前先读。三类文档实质修改后，使用 `doc-reviewer` subagent 按 `docs/review.md` 审查 `docs/check.py` 查不了的内容，再根据结果修改，拿不准的先询问用户；无法使用该 subagent 时，自行对照 `docs/review.md` 审查。
 
 ## 代码与设计
 
